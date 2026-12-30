@@ -74,9 +74,3 @@ Signing (`src/signing/`):
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for step-by-step guides on adding API methods, transport changes, and config
 updates.
-
-## Related Docs
-
-- [ARCHITECTURE.md](ARCHITECTURE.md) — detailed technical architecture
-- [docs/SECURITY.md](docs/SECURITY.md) — auth model and signing
-- [docs/QUALITY_SCORE.md](docs/QUALITY_SCORE.md) — quality standards
